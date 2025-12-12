@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JBenAvil - Sociedad de Inversiones</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+    <div class="header">
+        <h1>JBenAvil</h1>
+        <p>SOCIEDAD DE INVERSIONES</p>
+    </div>
+
+    <!-- Barra de Navegación Global -->
+    <nav class="global-nav">
+        <div class="nav-container">
+            <div class="nav-item" onclick="navigateTo('mainPage')">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-text">Home</span>
+            </div>
+            <div class="nav-item" onclick="navigateTo('nosotrosPage')">
+                <i class="fas fa-users nav-icon"></i>
+                <span class="nav-text">Nosotros</span>
+            </div>
+            <div class="nav-item" onclick="navigateTo('formalizacionPage')">
+                <i class="fas fa-user-tie nav-icon"></i>
+                <span class="nav-text">Formalización</span>
+            </div>
+            <div class="nav-item" onclick="navigateTo('oficinaPage')">
+                <i class="fas fa-building nav-icon"></i>
+                <span class="nav-text">Oficinas Virtual</span>
+            </div>
+            <div class="nav-item" onclick="navigateTo('softwarePage')">
+                <i class="fas fa-code nav-icon"></i>
+                <span class="nav-text">Software</span>
+            </div>
+            <div class="nav-item" onclick="navigateTo('editorialPage')">
+                <i class="fas fa-book nav-icon"></i>
+                <span class="nav-text">Editorial</span>
+            </div>
+            <div class="nav-item" onclick="navigateTo('planesEditorialesPage')">
+                <i class="fas fa-pen-fancy nav-icon"></i>
+                <span class="nav-text">Publica tu Libro</span>
+            </div>
+            <div class="nav-item" onclick="navigateTo('academyPage')">
+                <i class="fas fa-graduation-cap nav-icon"></i>
+                <span class="nav-text">Academy</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Página Principal -->
+    <div id="mainPage" class="page-content active">
+        <div class="container-custom">
+            <div id="businessContainer"></div>
+        </div>
+    </div>
+
+    <!-- Página Solutions Landing -->
+    <div id="solutionsPage" class="page-content">
+        <div class="container-custom">
+            <div class="solutions-landing">
+                <div class="landing-hero">
+                    <div class="hero-logo">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=300&h=300&fit=crop" alt="Solutions Logo">
+                    </div>
+                    <div class="hero-content">
+                        <h1>Soluciones Integrales para Empresas</h1>
+                        <p>Nuestra misión es proporcionar a Emprendedores y PYMES las herramientas, estrategias y conocimientos necesarios para maximizar su crecimiento, optimizando procesos, recursos y oportunidades. Nos comprometemos a ofrecer un acompañamiento cercano y adaptado a las necesidades de cada empresa, impulsando su escalabilidad mediante soluciones innovadoras y eficientes que garanticen su éxito.</p>
+                    </div>
+                </div>
+
+                <h2 class="services-title">Nuestros Servicios</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>Formalización de Empresa</h3>
+                        <p>Constituye tu empresa de manera rápida y legal con nuestro acompañamiento profesional.</p>
+                        <button class="btn-service" onclick="navigateTo('formalizacionPage')">Ver Planes</button>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Oficina Virtual</h3>
+                        <p>Dirección comercial y servicios de oficina sin costos fijos elevados.</p>
+                        <button class="btn-service" onclick="navigateTo('oficinaPage')">Ver Planes</button>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Desarrollo de Software</h3>
+                        <p>Soluciones tecnológicas personalizadas para digitalizar tu negocio.</p>
+                        <button class="btn-service" onclick="navigateTo('softwarePage')">Ver Planes</button>
+                    </div>
+                </div>
+
+                <div class="flex-plan-section">
+                    <h2 class="flex-title">Ahora Nuestro Plan Emprendedor es de Pago Flex</h2>
+                    <p class="flex-description">Nuestro plan emprendedor está diseñado exclusivamente para potenciar a emprendedores y guiarlos en el proceso de formalización, por eso nuestro plan incluye:</p>
+                    
+                    <div class="flex-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Constitución de Empresa</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Inicio de Actividades</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Contabilidad Mensual y Gestión Tributaria</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Asesoría Administrativa</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Página Web Informativa para tu Negocio</span>
+                        </div>
+                    </div>
+
+                    <h3 class="flex-subtitle">UN VERDADERO PLAN EMPRENDEDOR DE PAGO FLEXIBLE</h3>
+                    <p class="flex-payment">Paga en función de tus ventas mensuales:</p>
+
+                    <div class="flex-table-container">
+                        <table class="flex-table">
+                            <thead>
+                                <tr>
+                                    <th>Rango de Ingreso Mensual</th>
+                                    <th>Valor Flex</th>
+                                    <th>IVA</th>
+                                    <th>Valor Total</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>$0 - $10.000</td>
+                                    <td>$5.000</td>
+                                    <td>$950</td>
+                                    <td class="total-price">$5.950</td>
+                                </tr>
+                                <tr>
+                                    <td>$10.001 - $20.000</td>
+                                    <td>$10.000</td>
+                                    <td>$1.900</td>
+                                    <td class="total-price">$11.900</td>
+                                </tr>
+                                <tr>
+                                    <td>$20.001 - $50.000</td>
+                                    <td>$15.000</td>
+                                    <td>$2.850</td>
+                                    <td class="total-price">$17.850</td>
+                                </tr>
+                                <tr>
+                                    <td>$50.001 - $100.000</td>
+                                    <td>$20.000</td>
+                                    <td>$3.800</td>
+                                    <td class="total-price">$23.800</td>
+                                </tr>
+                                <tr>
+                                    <td>+ de $100.000</td>
+                                    <td>$25.000</td>
+                                    <td>$4.750</td>
+                                    <td class="total-price">$29.750</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página Nosotros -->
+    <div id="nosotrosPage" class="page-content">
+        <div class="container-custom">
+            <h2 class="area-title">Nosotros</h2>
+            <div style="text-align: center; padding: 60px 20px;">
+                <p style="font-size: 1.3rem; color: #b0b0b0; max-width: 800px; margin: 0 auto;">
+                    Contenido de valores corporativos y misión de la empresa (por definir)
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página Formalización de Empresas -->
+    <div id="formalizacionPage" class="page-content">
+        <div class="container-custom">
+            <h2 class="area-title">Formalización de Empresas</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>Plan Emprendedor</h3>
+                                <p>Ideal para iniciar tu negocio</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Plan Emprendedor</h3>
+                                <ul>
+                                    <li>Constitución de empresa</li>
+                                    <li>RUT empresarial</li>
+                                    <li>Asesoría legal básica</li>
+                                    <li>Inicio de actividades</li>
+                                    <li>Soporte 30 días</li>
+                                </ul>
+                                <p style="margin-top: 20px; font-size: 1.4rem;">$299.000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>Plan Pyme</h3>
+                                <p>Para pequeñas empresas en crecimiento</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Plan Pyme</h3>
+                                <ul>
+                                    <li>Todo lo del Plan Emprendedor</li>
+                                    <li>Contratos laborales</li>
+                                    <li>Asesoría tributaria</li>
+                                    <li>Registro de marca</li>
+                                    <li>Soporte 90 días</li>
+                                </ul>
+                                <p style="margin-top: 20px; font-size: 1.4rem;">$599.000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>Plan Empresa</h3>
+                                <p>Solución completa para grandes proyectos</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Plan Empresa</h3>
+                                <ul>
+                                    <li>Todo lo del Plan Pyme</li>
+                                    <li>Gobierno corporativo</li>
+                                    <li>Asesoría financiera</li>
+                                    <li>Protección IP completa</li>
+                                    <li>Soporte ilimitado 1 año</li>
+                                </ul>
+                                <p style="margin-top: 20px; font-size: 1.4rem;">$1.299.000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página Oficina Virtual -->
+    <div id="oficinaPage" class="page-content">
+        <div class="container-custom">
+            <h2 class="area-title">Oficina Virtual</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>Plan Semestral</h3>
+                                <p>Flexibilidad para 6 meses</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Plan Semestral</h3>
+                                <ul>
+                                    <li>Dirección comercial</li>
+                                    <li>Recepción de correspondencia</li>
+                                    <li>Uso de sala 4 hrs/mes</li>
+                                    <li>Atención telefónica</li>
+                                    <li>Duración: 6 meses</li>
+                                </ul>
+                                <p style="margin-top: 20px; font-size: 1.4rem;">$180.000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>Plan Anual</h3>
+                                <p>La opción más popular</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Plan Anual</h3>
+                                <ul>
+                                    <li>Todo lo del Plan Semestral</li>
+                                    <li>Uso de sala 8 hrs/mes</li>
+                                    <li>Escaneo de documentos</li>
+                                    <li>Casilla postal</li>
+                                    <li>Duración: 12 meses</li>
+                                </ul>
+                                <p style="margin-top: 20px; font-size: 1.4rem;">$320.000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>Plan Bianual</h3>
+                                <p>Máximo ahorro y beneficios</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Plan Bianual</h3>
+                                <ul>
+                                    <li>Todo lo del Plan Anual</li>
+                                    <li>Uso de sala ilimitado</li>
+                                    <li>Secretaria virtual</li>
+                                    <li>Oficina privada 1 día/mes</li>
+                                    <li>Duración: 24 meses</li>
+                                </ul>
+                                <p style="margin-top: 20px; font-size: 1.4rem;">$550.000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página Diseño de Software -->
+    <div id="softwarePage" class="page-content">
+        <div class="container-custom">
+            <h2 class="area-title">Diseño de Software</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>Páginas Web</h3>
+                                <p>Presencia digital profesional</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Páginas Web</h3>
+                                <ul>
+                                    <li>Diseño responsive</li>
+                                    <li>Hasta 5 secciones</li>
+                                    <li>Formulario de contacto</li>
+                                    <li>SEO básico</li>
+                                    <li>Hosting 1 año incluido</li>
+                                </ul>
+                                <p style="margin-top: 20px; font-size: 1.4rem;">$450.000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>Aplicaciones</h3>
+                                <p>Apps móviles a medida</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Aplicaciones</h3>
+                                <ul>
+                                    <li>iOS y Android</li>
+                                    <li>Diseño UX/UI premium</li>
+                                    <li>Base de datos incluida</li>
+                                    <li>Panel de administración</li>
+                                    <li>Mantenimiento 3 meses</li>
+                                </ul>
+                                <p style="margin-top: 20px; font-size: 1.4rem;">$2.500.000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>Software Empresarial</h3>
+                                <p>Soluciones corporativas completas</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Software Empresarial</h3>
+                                <ul>
+                                    <li>Desarrollo personalizado</li>
+                                    <li>Integración con sistemas</li>
+                                    <li>Arquitectura escalable</li>
+                                    <li>Capacitación incluida</li>
+                                    <li>Soporte 1 año</li>
+                                </ul>
+                                <p style="margin-top: 20px; font-size: 1.4rem;">Desde $5.000.000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página Academy -->
+    <div id="academyPage" class="page-content academy-theme">
+        <div class="container-custom">
+            <h2 class="area-title">Cursos Disponibles</h2>
+            <div id="coursesContainer"></div>
+        </div>
+    </div>
+
+    <!-- Página Editorial -->
+    <div id="editorialPage" class="page-content editorial-theme">
+        <div class="container-custom">
+            <h2 class="area-title">Ediciones JBenAvil</h2>
+            
+            <div class="editorial-services">
+                <h3 style="font-family: 'Playfair Display', serif; color: #c84850; font-size: 2rem; text-align: center; margin-bottom: 20px;">Servicios Editoriales</h3>
+                <p style="text-align: center; color: #b0b0b0; font-size: 1.15rem; margin-bottom: 30px;">
+                    Ofrecemos servicios profesionales de edición, diseño y publicación para llevar tu obra al siguiente nivel.
+                </p>
+                <div style="text-align: center; margin-bottom: 60px;">
+                    <button class="btn-service" onclick="navigateTo('planesEditorialesPage')" style="background: linear-gradient(135deg, #7a2828 0%, #c84850 50%, #e06870 100%);">
+                        Ver Servicios Editoriales
+                    </button>
+                </div>
+            </div>
+
+            <h3 style="font-family: 'Playfair Display', serif; color: #c84850; font-size: 2rem; text-align: center; margin: 50px 0 30px;">Libros Publicados</h3>
+            <div id="booksContainer"></div>
+        </div>
+    </div>
+
+    <!-- Página Planes Editoriales -->
+    <div id="planesEditorialesPage" class="page-content editorial-theme">
+        <div class="container-custom">
+            <h2 class="area-title">Servicios Editoriales</h2>
+            <p style="text-align: center; color: #b0b0b0; font-size: 1.15rem; margin-bottom: 50px;">
+                Elige el plan que mejor se adapte a tus necesidades de publicación
+            </p>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front" style="background: linear-gradient(135deg, #7a2828 0%, #c84850 50%, #d85860 100%);">
+                                <h3>Plan Básico</h3>
+                                <p>Publicación estándar</p>
+                            </div>
+                            <div class="flip-card-back" style="border-color: #c84850;">
+                                <h3 style="color: #c84850;">Plan Básico</h3>
+                                <ul>
+                                    <li>Corrección de estilo</li>
+                                    <li>Diseño de portada</li>
+                                    <li>Formato digital</li>
+                                    <li>ISBN incluido</li>
+                                    <li>Publicación en Amazon</li>
+                                </ul>
+                                <p style="margin-top: 20px; font-size: 1.4rem; color: #c84850;">Por definir</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front" style="background: linear-gradient(135deg, #7a2828 0%, #c84850 50%, #d85860 100%);">
+                                <h3>Plan Profesional</h3>
+                                <p>Publicación completa</p>
+                            </div>
+                            <div class="flip-card-back" style="border-color: #c84850;">
+                                <h3 style="color: #c84850;">Plan Profesional</h3>
+                                <ul>
+                                    <li>Todo del Plan Básico</li>
+                                    <li>Edición profesional</li>
+                                    <li>Marketing digital</li>
+                                    <li>Versión impresa</li>
+                                    <li>Distribución nacional</li>
+                                </ul>
+                                <p style="margin-top: 20px; font-size: 1.4rem; color: #c84850;">Por definir</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front" style="background: linear-gradient(135deg, #7a2828 0%, #c84850 50%, #d85860 100%);">
+                                <h3>Plan Premium</h3>
+                                <p>Lanzamiento editorial</p>
+                            </div>
+                            <div class="flip-card-back" style="border-color: #c84850;">
+                                <h3 style="color: #c84850;">Plan Premium</h3>
+                                <ul>
+                                    <li>Todo del Plan Profesional</li>
+                                    <li>Evento de lanzamiento</li>
+                                    <li>Campaña publicitaria</li>
+                                    <li>Relaciones públicas</li>
+                                    <li>Distribución internacional</li>
+                                </ul>
+                                <p style="margin-top: 20px; font-size: 1.4rem; color: #c84850;">Por definir</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=200&h=200&fit=crop" alt="JBenAvil Logo">
+            </div>
+            <div class="footer-social">
+                <a href="https://facebook.com" target="_blank" class="social-icon" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" class="social-icon" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="social-icon" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" class="social-icon" title="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://youtube.com" target="_blank" class="social-icon" title="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+            <div class="footer-rights">
+                <p>&copy; 2024 JBenAvil</p>
+                <p>Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/56912345678?text=Hola,%20estoy%20interesado%20en%20sus%20servicios" target="_blank" class="whatsapp-float" title="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Data JSON
+        const data = {
+            businesses: [
+                {
+                    id: 1,
+                    name: "JBenAvil Solutions Of Business",
+                    description: "Soluciones integrales para el crecimiento y desarrollo de tu empresa. Desde la formalización hasta el diseño de software empresarial.",
+                    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=400&fit=crop",
+                    border: "silver",
+                    page: "solutionsPage"
+                },
+                {
+                    id: 2,
+                    name: "JBenAvil Academy",
+                    description: "Academia de formación profesional con cursos especializados en negocios, tecnología y desarrollo personal para impulsar tu carrera.",
+                    image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400&h=400&fit=crop",
+                    border: "blue",
+                    page: "academyPage"
+                },
+                {
+                    id: 3,
+                    name: "Ediciones JBenAvil",
+                    description: "Editorial especializada en publicaciones de negocios, emprendimiento y desarrollo profesional. Libros que transforman vidas.",
+                    image: "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400&h=400&fit=crop",
+                    border: "red",
+                    page: "editorialPage"
+                }
+            ],
+            courses: [
+                {
+                    id: 1,
+                    title: "Gestión Empresarial Avanzada",
+                    description: "Domina las estrategias de gestión para llevar tu empresa al siguiente nivel. Incluye finanzas, operaciones y liderazgo.",
+                    price: "$299.000",
+                    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=300&h=400&fit=crop",
+                    whatsapp: "+56912345678"
+                },
+                {
+                    id: 2,
+                    title: "Marketing Digital y Ventas",
+                    description: "Aprende las técnicas más efectivas de marketing digital, redes sociales y estrategias de ventas online.",
+                    price: "$249.000",
+                    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=300&h=400&fit=crop",
+                    whatsapp: "+56912345678"
+                },
+                {
+                    id: 3,
+                    title: "Desarrollo de Software Full Stack",
+                    description: "Conviértete en desarrollador full stack. Frontend, backend, bases de datos y despliegue de aplicaciones.",
+                    price: "$399.000",
+                    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=300&h=400&fit=crop",
+                    whatsapp: "+56912345678"
+                },
+                {
+                    id: 4,
+                    title: "Finanzas Corporativas",
+                    description: "Análisis financiero, valoración de empresas, estructura de capital y decisiones de inversión estratégicas.",
+                    price: "$349.000",
+                    image: "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=300&h=400&fit=crop",
+                    whatsapp: "+56912345678"
+                }
+            ],
+            books: [
+                {
+                    id: 1,
+                    title: "El Camino del Emprendedor",
+                    author: "Juan Benavides Avilés",
+                    description: "Una guía práctica y motivacional para transformar tu idea en un negocio exitoso. Basado en experiencias reales.",
+                    image: "https://images.unsplash.com/photo-1589998059171-988d887df646?w=300&h=400&fit=crop",
+                    amazon: "https://amazon.com",
+                    whatsapp: "+56912345678"
+                },
+                {
+                    id: 2,
+                    title: "Inversiones Inteligentes",
+                    author: "Juan Benavides Avilés",
+                    description: "Estrategias probadas para multiplicar tu capital. Aprende a invertir con sabiduría en el mercado actual.",
+                    image: "https://images.unsplash.com/photo-1592496431122-2349e0fbc666?w=300&h=400&fit=crop",
+                    amazon: "https://amazon.com",
+                    whatsapp: "+56912345678"
+                },
+                {
+                    id: 3,
+                    title: "Liderazgo Transformacional",
+                    author: "María Benítez",
+                    description: "Descubre cómo ser el líder que tu equipo necesita. Herramientas prácticas para inspirar y motivar.",
+                    image: "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=300&h=400&fit=crop",
+                    amazon: "https://amazon.com",
+                    whatsapp: "+56912345678"
+                }
+            ]
+        };
+
+        // Renderizar negocios principales
+        function renderBusinesses() {
+            const container = document.getElementById('businessContainer');
+            container.innerHTML = data.businesses.map(business => `
+                <div class="business-card ${business.border}">
+                    <img src="${business.image}" alt="${business.name}">
+                    <div class="business-info">
+                        <h2>${business.name}</h2>
+                        <p>${business.description}</p>
+                        <button class="btn-premium" onclick="navigateTo('${business.page}')">
+                            Ver más <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Renderizar cursos
+        function renderCourses() {
+            const container = document.getElementById('coursesContainer');
+            container.innerHTML = data.courses.map(course => `
+                <div class="item-card">
+                    <img src="${course.image}" alt="${course.title}">
+                    <div class="item-info">
+                        <div>
+                            <h3>${course.title}</h3>
+                            <p>${course.description}</p>
+                            <p class="price">${course.price}</p>
+                        </div>
+                        <div class="button-group">
+                            <a href="#" class="btn-download" onclick="event.preventDefault(); alert('Descargando malla curricular...')">
+                                <i class="fas fa-download"></i> Descargar Malla
+                            </a>
+                            <a href="https://wa.me/${course.whatsapp}" target="_blank" class="btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Renderizar libros
+        function renderBooks() {
+            const container = document.getElementById('booksContainer');
+            container.innerHTML = data.books.map(book => `
+                <div class="item-card">
+                    <img src="${book.image}" alt="${book.title}">
+                    <div class="item-info">
+                        <div>
+                            <h3>${book.title}</h3>
+                            <p class="author">Por: ${book.author}</p>
+                            <p>${book.description}</p>
+                        </div>
+                        <div class="button-group">
+                            <a href="${book.amazon}" target="_blank" class="btn-amazon">
+                                <i class="fab fa-amazon"></i> Comprar en Amazon
+                            </a>
+                            <a href="https://wa.me/${book.whatsapp}" target="_blank" class="btn-whatsapp">
+                                <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Navegación entre páginas
+        function navigateTo(pageId) {
+            document.querySelectorAll('.page-content').forEach(page => {
+                page.classList.remove('active');
+            });
+            document.getElementById(pageId).classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Inicializar la página
+        document.addEventListener('DOMContentLoaded', function() {
+            renderBusinesses();
+            renderCourses();
+            renderBooks();
+        });
+    </script>
+</body>
+</html>
